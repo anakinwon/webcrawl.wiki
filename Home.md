@@ -88,18 +88,35 @@
 - 메뉴 > 홈 > 고급 편집기 : 아래의 내용 입력 ↓
 
 let
-    url = "https://openapi.naver.com/v1/search/shop.json?query=노트북&display=100&sort=sim&start=1&exclude=used:rental:cbshop:중고:렌탈:해외직구:구매대행",
-    headers = [#"Content-Type"="application/json", #"X-Naver-Client-Id"="VKfgK4lgJbyNXunp15Hq", #"X-Naver-Client-Secret"="0Mw2k2Zkpa"],
-    response = Json.Document(Web.Contents(url,
-        [
-            Headers = headers
-        ])),
-    items = response[items],
-    #"테이블로 변환됨" = Table.FromList(items, Splitter.SplitByNothing(), null, null, ExtraValues.Error),
-    #"확장된 Column1" = Table.ExpandRecordColumn(#"테이블로 변환됨", "Column1", {"title", "link", "image", "lprice", "hprice", "mallName", "productId", "productType", "brand", "maker", "category1", "category2", "category3", "category4"}, {"title", "link", "image", "lprice", "hprice", "mallName", "productId", "productType", "brand", "maker", "category1", "category2", "category3", "category4"}),
-    #"변경된 유형" = Table.TransformColumnTypes(#"확장된 Column1",{{"lprice", Int64.Type}})
-in    
+    원본 = (current) =>
+    let
+        url = "https://openapi.naver.com/v1/search/shop.json?query=노트북&display=100&sort=sim&start="&Number.ToText((100*(current-1))+1),
+        headers = [#"Content-Type"="application/json", #"X-Naver-Client-Id"="VKfgK4lgJbyNXunp15Hq", #"X-Naver-Client-Secret"="0Mw2k2Zkpa"],
+        response = Json.Document(Web.Contents(url,
+            [
+                Headers = headers
+            ])),
+        items = response[items],
+        #"테이블로 변환됨" = Table.FromList(items, Splitter.SplitByNothing(), null, null, ExtraValues.Error),
+        #"확장된 Column1" = Table.ExpandRecordColumn(#"테이블로 변환됨", "Column1", {"title", "link", "image", "lprice", "hprice", "mallName", "productId", "productType", "brand", "maker", "category1", "category2", "category3", "category4"}, {"title", "link", "image", "lprice", "hprice", "mallName", "productId", "productType", "brand", "maker", "category1", "category2", "category3", "category4"}),
+        #"변경된 유형" = Table.TransformColumnTypes(#"확장된 Column1",{{"lprice", Int64.Type}})
+    in    
+        #"변경된 유형"  
+in
+    원본
+
+
+
+-- 반복해서 수행하기
+let
+    startTable = #table({},{}),
+    resultTotal = List.Accumulate({1..10}, startTable, (state, current) => Table.Combine({state, get_list(current)})),
+    #"변경된 유형" = Table.TransformColumnTypes(resultTotal,{{"title", type text}, {"link", type text}, {"image", type text}, {"lprice", Int64.Type}, {"hprice", Int64.Type}, {"mallName", type text}, {"productId", type text}, {"productType", type text}, {"brand", type text}, {"maker", type text}, {"category1", type text}, {"category2", type text}, {"category3", type text}, {"category4", type text}})
+
+in
     #"변경된 유형"
+
+
 
 
 
