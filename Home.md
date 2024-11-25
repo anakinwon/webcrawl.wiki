@@ -78,7 +78,7 @@ in
     - JSON => https://openapi.naver.com/v1/search/shop.json
 
 
-/* 네이버상품 : 장갑,  API호출 */
+    - 네이버상품 : 장갑,  API호출 
 let
     url = "https://openapi.naver.com/v1/search/shop.json?query=장갑&display=100&start=1&sort=date",
     headers = [#"Content-Type"="application/json", #"X-Naver-Client-Id"="VKfgK4lgJbyNXunp15Hq", #"X-Naver-Client-Secret"="0Mw2k2Zkpa"],
@@ -91,10 +91,10 @@ in
 
 
     - <상품정보 링크>
-       =HYPERLINK( , "[클릭]")    
+    - =HYPERLINK( , "[클릭]")    
 
     - <사진 링크>
-      =HYPERLINK( , "[사진링크]")
+    -  =HYPERLINK( , "[사진링크]")
 
 
 
