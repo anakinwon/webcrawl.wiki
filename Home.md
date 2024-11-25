@@ -1,12 +1,13 @@
-**_# <Welcome to the webcrawl wiki!>_**
+<Welcome to the webcrawl wiki!>
 
-데이터 스토리 다비 https://www.youtube.com/@datastorydavi
-데이터 스토리 다비 https://datastorydavi.tistory.com/
-클릭!클릭! 코딩없이 시작하는 엑셀 크롤링 https://wikidocs.net/book/7776
-
-
-엑셀 2010, 2013 버전 이용자를 위한 플러그인
-https://www.microsoft.com/ko-kr/download/details.aspx?id=39379
+* 데이터 스토리 다비 
+    - https://www.youtube.com/@datastorydavi
+* 데이터 스토리 다비 
+    - https://datastorydavi.tistory.com/
+* 클릭!클릭! 코딩없이 시작하는 엑셀 크롤링 
+    - https://wikidocs.net/book/7776
+* 엑셀 2010, 2013 버전 이용자를 위한 플러그인
+    - https://www.microsoft.com/ko-kr/download/details.aspx?id=39379
 
 
 
