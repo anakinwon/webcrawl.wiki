@@ -74,8 +74,11 @@
 
 
 <쇼핑>
+
     - XML => https://openapi.naver.com/v1/search/shop.xml
     - JSON => https://openapi.naver.com/v1/search/shop.json
+
+
 
 
 <네이버상품 : 장갑,  API호출>
