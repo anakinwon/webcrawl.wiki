@@ -79,6 +79,11 @@
 
 
 <네이버상품 : 장갑,  API호출>
+
+- 메뉴 > 데이터 > 데이터 가져오기 > 기타 원본에서(O) > 빈쿼리(Q)
+
+- 메뉴 > 홈 > 고급 편집기 : 아래의 내용 입력 ↓
+
     - let
     -     url = "https://openapi.naver.com/v1/search/shop.json?query=장갑&display=100&start=1&sort=date",
     -     headers = [#"Content-Type"="application/json", #"X-Naver-Client-Id"="VKfgK4lgJbyNXunp15Hq", #"X-Naver-Client-Secret"="0Mw2k2Zkpa"],
