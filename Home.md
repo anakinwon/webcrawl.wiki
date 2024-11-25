@@ -68,12 +68,15 @@ in
 7.네이버 쇼핑, 블로그 검색(API)
 
 <블로그>
-XML => https://openapi.naver.com/v1/search/blog.xml
-JSON => https://openapi.naver.com/v1/search/blog.json
+
+    - XML => https://openapi.naver.com/v1/search/blog.xml
+    - JSON => https://openapi.naver.com/v1/search/blog.json
+
 
 <쇼핑>
-XML => https://openapi.naver.com/v1/search/shop.xml
-JSON => https://openapi.naver.com/v1/search/shop.json
+    - XML => https://openapi.naver.com/v1/search/shop.xml
+    - JSON => https://openapi.naver.com/v1/search/shop.json
+
 
 /* 네이버상품 : 장갑,  API호출 */
 let
@@ -87,12 +90,16 @@ in
     response
 
 
-<상품정보 링크>
-=HYPERLINK( , "[클릭]")    
+    - <상품정보 링크>
+       =HYPERLINK( , "[클릭]")    
 
-<사진 링크>
-=HYPERLINK( , "[사진링크]")
+    - <사진 링크>
+      =HYPERLINK( , "[사진링크]")
+
 
 
 
 8.ChatGPT 기능 연결(API)
+
+
+
