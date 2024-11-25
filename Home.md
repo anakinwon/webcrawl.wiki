@@ -84,6 +84,7 @@
 
 - 메뉴 > 홈 > 고급 편집기 : 아래의 내용 입력 ↓
 
+`
 - let
 -     url = "https://openapi.naver.com/v1/search/shop.json?query=장갑&display=100&start=1&sort=date",
 -     headers = [#"Content-Type"="application/json", #"X-Naver-Client-Id"="VKfgK4lgJbyNXunp15Hq", #"X-Naver-Client-Secret"="0Mw2k2Zkpa"],
@@ -93,7 +94,7 @@
 -         ]))
 - in    
 -     response
-
+`
 
     - <상품정보 링크>
     - =HYPERLINK( , "[클릭]")    
