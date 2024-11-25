@@ -50,11 +50,49 @@
     - API 요청값을 변경하여 다양한 데이터 수집
 
 
+let
+    startTable = #table({},{}),
+    resultTotal = List.Accumulate({0..11}, startTable, (state, current) => Table.Combine({state, get_price(current)}))
+
+in
+    resultTotal
+
 
 
 
 6.조달청 나라장터 입찰정보(Web, API)
 
+
+
+
 7.네이버 쇼핑, 블로그 검색(API)
+
+<블로그>
+XML => https://openapi.naver.com/v1/search/blog.xml
+JSON => https://openapi.naver.com/v1/search/blog.json
+
+<쇼핑>
+XML => https://openapi.naver.com/v1/search/shop.xml
+JSON => https://openapi.naver.com/v1/search/shop.json
+
+/* 네이버상품 : 장갑,  API호출 */
+let
+    url = "https://openapi.naver.com/v1/search/shop.json?query=장갑&display=100&start=1&sort=date",
+    headers = [#"Content-Type"="application/json", #"X-Naver-Client-Id"="VKfgK4lgJbyNXunp15Hq", #"X-Naver-Client-Secret"="0Mw2k2Zkpa"],
+    response = Json.Document(Web.Contents(url,
+        [
+            Headers = headers
+        ]))
+in    
+    response
+
+
+<상품정보 링크>
+=HYPERLINK( , "[클릭]")    
+
+<사진 링크>
+=HYPERLINK( , "[사진링크]")
+
+
 
 8.ChatGPT 기능 연결(API)
