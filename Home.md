@@ -149,3 +149,27 @@ https://developers.naver.com/docs/serviceapi/search/shopping/shopping.md#%EC%87%
 https://openapi.naver.com/v1/search/shop.xml  | XML
 https://openapi.naver.com/v1/search/shop.json | JSON
 ---------------------------------------------------------
+
+
+
+
+
+let
+    원본 = (current) =>
+    let 
+        search_text = "빈티지%20트로피컬%20마스킹테이프",
+        url = "https://openapi.naver.com/v1/search/shop.json?query="&search_text&"&display=100&originalQuerySearch=true&sort=sim&exclude=used:rental:cbshop:중고:렌탈:해외직구:구매대행&start="&Number.ToText((current-1)*100+1),
+        headers = [#"Content-Type"="application/json", #"X-Naver-Client-Id"="VKfgK4lgJbyNXunp15Hq", #"X-Naver-Client-Secret"="0Mw2k2Zkpa"],
+        response = Json.Document(Web.Contents(url, 
+            [ 
+                Headers = headers 
+            ])),
+        items = response[items],
+        #"테이블로 변환됨" = Table.FromList(items, Splitter.SplitByNothing(), null, null, ExtraValues.Error),
+        #"확장된 Column1" = Table.ExpandRecordColumn(#"테이블로 변환됨", "Column1", {"title", "link", "image", "lprice", "hprice", "mallName", "productId", "productType", "brand", "maker", "category1", "category2", "category3", "category4"}, {"title", "link", "image", "lprice", "hprice", "mallName", "productId", "productType", "brand", "maker", "category1", "category2", "category3", "category4"}),
+        #"변경된 유형" = Table.TransformColumnTypes(#"확장된 Column1",{{"title", type text}, {"link", type text}, {"image", type text}, {"lprice", Int64.Type}, {"hprice", Int64.Type}, {"mallName", type text}, {"productId", type text}, {"productType", type text}, {"brand", type text}, {"maker", type text}, {"category1", type text}, {"category2", type text}, {"category3", type text}, {"category4", type text}}),
+        #"제거된 열 수" = Table.RemoveColumns(#"변경된 유형",{"hprice", "productId", "productType", "category3", "category4"})
+    in
+        #"제거된 열 수"
+in
+    원본
