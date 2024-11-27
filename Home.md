@@ -191,9 +191,9 @@ in
 
 
 <검색링크확인하기>
-A2:네이버가격비교	
-B2:갤럭시Z플립6 전색상 가능 특가재고	
-C2:="https://search.shopping.naver.com/search/all?query="&B2&"&vertical=search"
-D2:" "
-E2:=HYPERLINK(C2,C2)
+
+   - A2:갤럭시Z플립6 전색상 가능 특가재고	
+   - B2:==IF(A2="","",("https://search.shopping.naver.com/search/all?adQuery="&A2&"&fo=true&origQuery="&A2&"&pagingIndex=1&pagingSize=40&productSet=total&query="&A2&"&sort=price_asc&timestamp=&viewType=list"))
+   - C2:" "
+   - D2:=HYPERLINK(B2,B2)
 
