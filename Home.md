@@ -153,11 +153,11 @@ https://openapi.naver.com/v1/search/shop.json | JSON
 
 
 
-
+<상품 검색어 입력>
 let
     원본 = (current) =>
     let 
-        search_text = "빈티지%20트로피컬%20마스킹테이프",
+        search_text = "빈티지 트로피컬 마스킹테이프",
         url = "https://openapi.naver.com/v1/search/shop.json?query="&search_text&"&display=100&originalQuerySearch=true&sort=sim&exclude=used:rental:cbshop:중고:렌탈:해외직구:구매대행&start="&Number.ToText((current-1)*100+1),
         headers = [#"Content-Type"="application/json", #"X-Naver-Client-Id"="VKfgK4lgJbyNXunp15Hq", #"X-Naver-Client-Secret"="0Mw2k2Zkpa"],
         response = Json.Document(Web.Contents(url, 
@@ -173,3 +173,14 @@ let
         #"제거된 열 수"
 in
     원본
+
+
+
+
+<상품500개 조회>
+let
+    startTable = #table({},{}),
+    resultTotal = List.Accumulate({1..5}, startTable, (state, current) => Table.Combine({state, 상품검색어입력(current)})),
+    #"이름을 바꾼 열 수" = Table.RenameColumns(resultTotal,{{"title", "상품명"}, {"link", "상품링크"}, {"image", "상품이미지"}, {"lprice", "최저가"}, {"mallName", "판매몰"}, {"brand", "브렌드"}, {"maker", "메이커"}, {"category1", "분류1"}, {"category2", "분류2"}})
+in
+    #"이름을 바꾼 열 수"
