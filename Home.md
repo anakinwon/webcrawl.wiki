@@ -153,11 +153,12 @@ https://openapi.naver.com/v1/search/shop.json | JSON
 
 
 
+
 <상품 검색어 입력>
 let
     원본 = (current) =>
     let 
-        search_text = "빈티지 트로피컬 마스킹테이프",
+        search_text = "갤럭시Z플립6 전색상 가능 특가재고",
         url = "https://openapi.naver.com/v1/search/shop.json?query="&search_text&"&display=100&originalQuerySearch=true&sort=sim&exclude=used:rental:cbshop:중고:렌탈:해외직구:구매대행&start="&Number.ToText((current-1)*100+1),
         headers = [#"Content-Type"="application/json", #"X-Naver-Client-Id"="VKfgK4lgJbyNXunp15Hq", #"X-Naver-Client-Secret"="0Mw2k2Zkpa"],
         response = Json.Document(Web.Contents(url, 
@@ -184,3 +185,15 @@ let
     #"이름을 바꾼 열 수" = Table.RenameColumns(resultTotal,{{"title", "상품명"}, {"link", "상품링크"}, {"image", "상품이미지"}, {"lprice", "최저가"}, {"mallName", "판매몰"}, {"brand", "브렌드"}, {"maker", "메이커"}, {"category1", "분류1"}, {"category2", "분류2"}})
 in
     #"이름을 바꾼 열 수"
+
+
+
+
+
+<검색링크확인하기>
+A2:네이버가격비교	
+B2:갤럭시Z플립6 전색상 가능 특가재고	
+C2:="https://search.shopping.naver.com/search/all?query="&B2&"&vertical=search"
+D2:" "
+E2:=HYPERLINK(C2,C2)
+
