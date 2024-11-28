@@ -249,8 +249,8 @@ in
 
 <검색링크확인하기>
 
-   - A2:갤럭시Z플립6 전색상 가능 특가재고	
-   - B2:=IF(A2="","",("https://search.shopping.naver.com/search/all?adQuery="&A2&"&fo=true&origQuery="&A2&"&pagingIndex=1&pagingSize=40&productSet=total&query="&A2&"&sort=price_asc&timestamp=&viewType=list"))
+   - A2:보조배터리 모디스보조배터리
+   - B2:=IF(A3="","",CONCAT("https://search.shopping.naver.com/search/all?adQuery=",A3,"&fo=true&origQuery=",A3,"&pagingIndex=1&pagingSize=40&productSet=total&query=",A3,""))
    - C2:" "
    - D2:=HYPERLINK(B2,B2)
 
