@@ -1,3 +1,16 @@
+<MS-SQL 날짜 계산>
+select DATEADD(YEAR,  -10, '2024-11-01')  as year_M10   -- 날짜계산 10년 전
+     , DATEADD(YEAR,   10, '2024-11-01')  as year_P10   -- 날짜계산 10년 후
+     , DATEADD(MONTH, -10, '2024-11-01')  as month_M10  -- 날짜계산 10개월 전
+     , DATEADD(MONTH,  10, '2024-11-01')  as month_P10  -- 날짜계산 10개월 후
+     , DATEADD(DAY,   -10, '2024-11-01')  as day_M10    -- 날짜계산 10일 전
+     , DATEADD(DAY,    10, '2024-11-01')  as day_P10    -- 날짜계산 10일 후
+     , DATEDIFF(YEAR, '1974-09-30', GETDATE())          -- 날짜계산 출생 이후 오늘 몇 년 지났는지?!
+     , DATEDIFF(MONTH,'1974-09-30', GETDATE())          -- 날짜계산 출생 이후 오늘 몇 달 지났는지?!
+     , DATEDIFF(DAY,  '1974-03-28', GETDATE())          -- 날짜계산 출생 이후 오늘 몇 일 지났는지?!
+    ;
+
+
 <Welcome to the webcrawl wiki!>
 
 * 데이터 스토리 다비 
