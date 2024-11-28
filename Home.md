@@ -242,5 +242,5 @@ let
 in
     resultTotal
 
-
+![](https://kdred.fuz.co.kr/redmine/attachments/download/410/clipboard-202411281203-gqnne.png)
 
