@@ -181,8 +181,8 @@ in
 <상품500개 조회>
 let
     startTable = #table({},{}),
-    resultTotal = List.Accumulate({1..5}, startTable, (state, current) => Table.Combine({state, 상품검색어입력(current)})),
-    #"이름을 바꾼 열 수" = Table.RenameColumns(resultTotal,{{"title", "상품명"}, {"link", "상품링크"}, {"image", "상품이미지"}, {"lprice", "최저가"}, {"mallName", "판매몰"}, {"brand", "브렌드"}, {"maker", "메이커"}, {"category1", "분류1"}, {"category2", "분류2"}})
+    resultTotal = List.Accumulate({1..5}, startTable, (state, current) => Table.Combine({state, set_keyword(current)})),
+    #"이름을 바꾼 열 수" = Table.RenameColumns(resultTotal,{{"상품명", "상품명"}, {"연결", "연결"}, {"사진", "사진"}, {"최저가", "최저가"}, {"판매몰", "판매몰"}, {"브랜드", "브랜드"}, {"메이커", "메이커"}})
 in
     #"이름을 바꾼 열 수"
 
@@ -196,4 +196,51 @@ in
    - B2:=IF(A2="","",("https://search.shopping.naver.com/search/all?adQuery="&A2&"&fo=true&origQuery="&A2&"&pagingIndex=1&pagingSize=40&productSet=total&query="&A2&"&sort=price_asc&timestamp=&viewType=list"))
    - C2:" "
    - D2:=HYPERLINK(B2,B2)
+
+
+
+
+
+
+
+
+
+
+
+<검색상품명입력>
+--
+let
+    원본 = (current) =>
+    let 
+        search_text = "보조배터리 모디스보조배터리",
+        url = "https://openapi.naver.com/v1/search/shop.json?query="&search_text&"&display=100&originalQuerySearch=true&sort=sim&exclude=used:rental:cbshop:중고:렌탈:해외직구:구매대행&start="&Number.ToText((current-1)*100+1),
+        headers = [#"Content-Type"="application/json", #"X-Naver-Client-Id"="VKfgK4lgJbyNXunp15Hq", #"X-Naver-Client-Secret"="0Mw2k2Zkpa"],
+        response = Json.Document(Web.Contents(url, 
+            [ 
+                Headers = headers 
+            ])),
+        items = response[items],
+        #"테이블로 변환됨" = Table.FromList(items, Splitter.SplitByNothing(), null, null, ExtraValues.Error),
+        #"확장된 Column1" = Table.ExpandRecordColumn(#"테이블로 변환됨", "Column1", {"title", "link", "image", "lprice", "mallName", "brand", "maker"}, {"title", "link", "image", "lprice", "mallName", "brand", "maker"}),
+        #"변경된 유형" = Table.TransformColumnTypes(#"확장된 Column1",{{"title", type text}, {"link", type text}, {"image", type text}, {"lprice", Int64.Type}, {"mallName", type text}, {"brand", type text}, {"maker", type text}}),
+        #"이름을 바꾼 열 수" = Table.RenameColumns(#"변경된 유형",{{"title", "상품명"}, {"link", "연결"}, {"image", "사진"}, {"lprice", "최저가"}, {"mallName", "판매몰"}, {"brand", "브랜드"}, {"maker", "메이커"}}),
+        #"바꾼 값" = Table.ReplaceValue(#"이름을 바꾼 열 수","<b>","",Replacer.ReplaceText,{"상품명"}),
+        #"바꾼 값1" = Table.ReplaceValue(#"바꾼 값","</b>","",Replacer.ReplaceText,{"상품명"})
+    in
+        #"바꾼 값1"      
+in
+    원본
+
+
+
+
+<상품반복조회>
+--
+let
+    startTable = #table({},{}),
+    resultTotal = List.Accumulate({1..3}, startTable, (state, current) => Table.Combine({state, 검색상품명입력(current)}))
+in
+    resultTotal
+
+
 
