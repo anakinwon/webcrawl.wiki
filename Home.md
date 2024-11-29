@@ -223,7 +223,7 @@ in
 let
     원본 = (current) =>
     let 
-        search_text = "보조배터리 모디스보조배터리",
+        search_text = "신일 중포장 박스테이프 80m 투명 테이프 OPP테이프 40개",
         url = "https://openapi.naver.com/v1/search/shop.json?query="&search_text&"&display=100&originalQuerySearch=true&sort=sim&exclude=used:rental:cbshop:중고:렌탈:해외직구:구매대행&start="&Number.ToText((current-1)*100+1),
         headers = [#"Content-Type"="application/json", #"X-Naver-Client-Id"="VKfgK4lgJbyNXunp15Hq", #"X-Naver-Client-Secret"="0Mw2k2Zkpa"],
         response = Json.Document(Web.Contents(url, 
@@ -267,10 +267,10 @@ in
 
 <검색링크확인하기>
 
-   - A2:보조배터리 모디스보조배터리
+   - A2:신일 중포장 박스테이프 80m 투명 테이프 OPP테이프 40개
    - B2:=IF(A3="","",CONCAT("https://search.shopping.naver.com/search/all?adQuery=",A3,"&fo=true&origQuery=",A3,"&pagingIndex=1&pagingSize=40&productSet=total&query=",A3,""))
    - C2:" "
-   - D2:=HYPERLINK(B2,B2)
+   - D2:=HYPERLINK(B3,B3)
 
 -----------------------------------------------------------------------------------------------------------------------------------
 -----------------------------------------------------------------------------------------------------------------------------------
