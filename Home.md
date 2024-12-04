@@ -1,3 +1,9 @@
+<Debezium을 사용하여 SQL Server에 CDC 구성하기>
+   - https://velog.io/@dambyul/Debezium%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%98%EC%97%AC-SQL-Server%EC%97%90-CDC-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0
+
+
+
+
 <MS-SQL 날짜 계산>
 /*
 select DATEADD(YEAR,  -10, '2024-11-01')  as year_M10   -- 날짜계산 10년 전
