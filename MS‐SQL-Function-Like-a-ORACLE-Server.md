@@ -2,6 +2,7 @@
 --==================================================
 -- 오라클 add_months를 mssql에서 사용하기 위한 함수
 --==================================================
+```
 CREATE FUNCTION [dbo].[ADD_MONTHS] (  
  @date datetime 
 , @m  INTEGER 
@@ -15,11 +16,12 @@ END
 -- 사용법
 SELECT dbo.ADD_MONTHS(GETDATE(), 1);
 
-
+```
 
 --=========================
 -- 공백문자를 null로 리턴
 --=========================
+```
 CREATE FUNCTION [dbo].[BLANK_TO_NULL]
 (@field varchar(255))
 RETURNS varchar(255)
@@ -34,12 +36,13 @@ END
 SELECT dbo.BLANK_TO_NULL('');
 SELECT dbo.BLANK_TO_NULL(' ');
 SELECT dbo.BLANK_TO_NULL(NULL);
-
+```
 
 
 --============================
 -- 문자열을 날짜형식으로 리턴
 --============================
+```
 CREATE FUNCTION [dbo].[CONVERT_STR_TO_DATETIME] (  
  @str VARCHAR(14)
 ) 
@@ -51,10 +54,12 @@ END
 
 -- 사용법
 SELECT dbo.CONVERT_STR_TO_DATETIME('20190902102520')
+```
 
 --========================
 -- 날짜형식을 문자로 리턴
 --========================
+```
 CREATE  FUNCTION [dbo].[DATE2STRING](
   @_fieldDate DATETIME, 
   @_timeType  VARCHAR(10)
@@ -90,12 +95,13 @@ END
 SELECT dbo.DATE2STRING(GETDATE(),'H');   --> 2019100213
 SELECT dbo.DATE2STRING(GETDATE(),'HM');  --> 201910021334
 SELECT dbo.DATE2STRING(GETDATE(),'HMS'); --> 20191002133433
-
+```
 
 
 --====================================
 -- 특정 문자열이 어디에 위치해 있는지 리턴
 --====================================
+```
 CREATE FUNCTION [dbo].[INSTR] (  
  @String1 nvarchar(max) 
 , @String2 nvarchar(max) 
@@ -118,12 +124,13 @@ END
 -- 사용법
 SELECT dbo.INSTR('ABCDEFGABC','ABC',1);  --> 1
 SELECT dbo.INSTR('ABCDEFGABC','ABC',2);  --> 8
-
+```
 
 
 --================================
 -- 오라클의 LPAD를 mssql에서 사용
 --================================
+```
 CREATE FUNCTION [dbo].[LPAD]
  (
   @mstr AS varchar(max),
@@ -143,13 +150,14 @@ END
 
 -- 사용법
 SELECT dbo.LPAD('11',5,'0');  --> 00011
-
+```
 
 
 
 --=======================================
 -- 숫자에 콤마를 붙여 특정 포맷으로 리턴
 --=======================================
+```
 -- @_fieldData를 ','를 찍어서 출력
 -- @_type 에 따라 아래 형식으로 변환
 -- 1 : 999,999,999,999 
@@ -160,7 +168,6 @@ SELECT dbo.LPAD('11',5,'0');  --> 00011
 -- 6 : 999,999,999,990.000
 -- 7 : 999,999,999,990.9999 (정수라도 소수점이 찍혀서 출력 123 > 123.)
 -- 8 : 999,999,990,990.0
-
 CREATE FUNCTION [dbo].[NUMBERFORMAT]
 (@_fieldData varchar(40), @_type numeric(2, 0))
 RETURNS varchar(40)
@@ -490,6 +497,7 @@ END
 -- 6 : 999,999,999,990.000
 -- 7 : 999,999,999,990.9999 (정수라도 소수점이 찍혀서 출력 123 > 123.)
 -- 8 : 999,999,990,990.0
+```
 
 
 
