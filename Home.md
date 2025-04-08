@@ -56,6 +56,255 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
+.xl65
+	{mso-number-format:"_-* \#\,\#\#0\.0000_-\;\\-* \#\,\#\#0\.0000_-\;_-* \0022-\0022_-\;_-\@_-";}
+.xl66
+	{mso-number-format:"_-* \#\,\#\#0_-\;\\-* \#\,\#\#0_-\;_-* \0022-\0022_-\;_-\@_-";
+	text-align:center;}
+.xl67
+	{mso-number-format:"_-* \#\,\#\#0\.000_-\;\\-* \#\,\#\#0\.000_-\;_-* \0022-\0022_-\;_-\@_-";}
+.xl68
+	{mso-number-format:"_-* \#\,\#\#0\.0000000_-\;\\-* \#\,\#\#0\.0000000_-\;_-* \0022-\0022_-\;_-\@_-";}
+.xl69
+	{font-weight:700;
+	mso-number-format:"_-* \#\,\#\#0_-\;\\-* \#\,\#\#0_-\;_-* \0022-\0022_-\;_-\@_-";
+	text-align:center;
+	border:.5pt solid windowtext;
+	background:#FFC000;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl70
+	{font-weight:700;
+	mso-number-format:"_-* \#\,\#\#0\.0000_-\;\\-* \#\,\#\#0\.0000_-\;_-* \0022-\0022_-\;_-\@_-";
+	text-align:center;
+	border:.5pt solid windowtext;
+	background:#FFC000;
+	mso-pattern:black none;}
+.xl71
+	{font-weight:700;
+	mso-number-format:"_-* \#\,\#\#0\.000_-\;\\-* \#\,\#\#0\.000_-\;_-* \0022-\0022_-\;_-\@_-";
+	text-align:center;
+	border:.5pt solid windowtext;
+	background:#FFC000;
+	mso-pattern:black none;}
+.xl72
+	{font-weight:700;
+	mso-number-format:"_-* \#\,\#\#0\.0000000_-\;\\-* \#\,\#\#0\.0000000_-\;_-* \0022-\0022_-\;_-\@_-";
+	text-align:center;
+	border:.5pt solid windowtext;
+	background:#FFC000;
+	mso-pattern:black none;}
+.xl73
+	{font-weight:700;
+	mso-number-format:"_-* \#\,\#\#0_-\;\\-* \#\,\#\#0_-\;_-* \0022-\0022_-\;_-\@_-";
+	text-align:center;
+	border:.5pt solid windowtext;
+	background:#FFC000;
+	mso-pattern:black none;}
+.xl74
+	{font-weight:700;
+	mso-number-format:"_-\\$* \#\,\#\#0\.00_ \;_-\\$* \\-\#\,\#\#0\.00\\ \;_-\\$* \0022-\0022??_ \;_-\@_ ";
+	border:.5pt solid windowtext;
+	background:#FFC000;
+	mso-pattern:black none;}
+.xl75
+	{font-weight:700;
+	mso-number-format:"_-\0022₩\0022* \#\,\#\#0\.0000_-\;\\-\0022₩\0022* \#\,\#\#0\.0000_-\;_-\0022₩\0022* \0022-\0022_-\;_-\@_-";
+	border:.5pt solid windowtext;
+	background:#FFC000;
+	mso-pattern:black none;}
+.xl76
+	{font-weight:700;
+	mso-number-format:"_-\[$₱-3409\]* \#\,\#\#0\.00_-\;\\-\[$₱-3409\]* \#\,\#\#0\.00_-\;_-\[$₱-3409\]* \0022-\0022??_-\;_-\@_-";
+	border:.5pt solid windowtext;
+	background:#FFC000;
+	mso-pattern:black none;}
+.xl77
+	{font-weight:700;
+	mso-number-format:"_-* \#\,\#\#0\.0000000_-\;\\-* \#\,\#\#0\.0000000_-\;_-* \0022-\0022_-\;_-\@_-";
+	border:.5pt solid windowtext;
+	background:#FFC000;
+	mso-pattern:black none;}
+.xl78
+	{font-weight:700;
+	mso-number-format:"mm\0022월\0022\\ dd\0022일\0022";
+	text-align:center;
+	border:.5pt solid windowtext;}
+.xl79
+	{mso-number-format:"_-\\$* \#\,\#\#0\.00_ \;_-\\$* \\-\#\,\#\#0\.00\\ \;_-\\$* \0022-\0022??_ \;_-\@_ ";
+	border:.5pt solid windowtext;}
+.xl80
+	{mso-number-format:"_-\0022₩\0022* \#\,\#\#0\.0000_-\;\\-\0022₩\0022* \#\,\#\#0\.0000_-\;_-\0022₩\0022* \0022-\0022_-\;_-\@_-";
+	border:.5pt solid windowtext;}
+.xl81
+	{mso-number-format:"_-\[$₱-3409\]* \#\,\#\#0\.00_-\;\\-\[$₱-3409\]* \#\,\#\#0\.00_-\;_-\[$₱-3409\]* \0022-\0022??_-\;_-\@_-";
+	border:.5pt solid windowtext;}
+.xl82
+	{mso-number-format:"_-* \#\,\#\#0\.0000000_-\;\\-* \#\,\#\#0\.0000000_-\;_-* \0022-\0022_-\;_-\@_-";
+	border:.5pt solid windowtext;}
+.xl83
+	{font-weight:700;
+	mso-number-format:"mm\0022월\0022\\ dd\0022일\0022";
+	text-align:center;
+	border:.5pt solid windowtext;
+	background:#FBE2D5;
+	mso-pattern:black none;}
+.xl84
+	{mso-number-format:"_-\\$* \#\,\#\#0\.00_ \;_-\\$* \\-\#\,\#\#0\.00\\ \;_-\\$* \0022-\0022??_ \;_-\@_ ";
+	border:.5pt solid windowtext;
+	background:#FBE2D5;
+	mso-pattern:black none;}
+.xl85
+	{mso-number-format:"_-\0022₩\0022* \#\,\#\#0\.0000_-\;\\-\0022₩\0022* \#\,\#\#0\.0000_-\;_-\0022₩\0022* \0022-\0022_-\;_-\@_-";
+	border:.5pt solid windowtext;
+	background:#FBE2D5;
+	mso-pattern:black none;}
+.xl86
+	{mso-number-format:"_-\[$₱-3409\]* \#\,\#\#0\.00_-\;\\-\[$₱-3409\]* \#\,\#\#0\.00_-\;_-\[$₱-3409\]* \0022-\0022??_-\;_-\@_-";
+	border:.5pt solid windowtext;
+	background:#FBE2D5;
+	mso-pattern:black none;}
+.xl87
+	{mso-number-format:"_-* \#\,\#\#0\.0000000_-\;\\-* \#\,\#\#0\.0000000_-\;_-* \0022-\0022_-\;_-\@_-";
+	border:.5pt solid windowtext;
+	background:#FBE2D5;
+	mso-pattern:black none;}
+.xl88
+	{color:red;
+	font-weight:700;
+	mso-number-format:"_-* \#\,\#\#0\.000_-\;\\-* \#\,\#\#0\.000_-\;_-* \0022-\0022_-\;_-\@_-";}
+.xl89
+	{color:#E97132;
+	font-weight:700;
+	mso-number-format:"mm\0022월\0022\\ dd\0022일\0022";
+	text-align:center;
+	border:.5pt solid windowtext;}
+.xl90
+	{color:#E97132;
+	mso-number-format:"_-\\$* \#\,\#\#0\.00_ \;_-\\$* \\-\#\,\#\#0\.00\\ \;_-\\$* \0022-\0022??_ \;_-\@_ ";
+	border:.5pt solid windowtext;}
+.xl91
+	{color:#E97132;
+	mso-number-format:"_-\0022₩\0022* \#\,\#\#0\.0000_-\;\\-\0022₩\0022* \#\,\#\#0\.0000_-\;_-\0022₩\0022* \0022-\0022_-\;_-\@_-";
+	border:.5pt solid windowtext;}
+.xl92
+	{color:#E97132;
+	mso-number-format:"_-\[$₱-3409\]* \#\,\#\#0\.00_-\;\\-\[$₱-3409\]* \#\,\#\#0\.00_-\;_-\[$₱-3409\]* \0022-\0022??_-\;_-\@_-";
+	border:.5pt solid windowtext;}
+.xl93
+	{color:#E97132;
+	mso-number-format:"_-* \#\,\#\#0\.0000000_-\;\\-* \#\,\#\#0\.0000000_-\;_-* \0022-\0022_-\;_-\@_-";
+	border:.5pt solid windowtext;}
+ruby
+	{ruby-align:left;}
+rt
+	{color:windowtext;
+	font-size:8.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"맑은 고딕", monospace;
+	mso-font-charset:129;
+	mso-char-type:none;
+	display:none;}
+-->
+</style>
+</head>
+
+<body link="#467886" vlink="#96607D">
+
+
+  |   |   | 5,465.174 |  
+-- | -- | -- | -- | --
+Transaction     Date | USDT | KRW | SUM | PI/USDT
+$ 31,818.85 | ₩      47,074,248.0360 | ₱         24,847.55 | 1.2805628
+02월 21일 | $         60.00 | ₩             88,800.0000 | ₱               93.79 | 0.6397000
+02월 24일 | $        271.27 | ₩           401,483.0040 | ₱             178.27 | 1.5216865
+02월 25일 | $     1,132.95 | ₩         1,676,762.8920 | ₱             731.82 | 1.5481234
+03월 03일 | $         16.76 | ₩             24,799.3240 | ₱               10.06 | 1.6660000
+03월 04일 | $        653.83 | ₩           967,662.3320 | ₱             386.05 | 1.6936242
+03월 07일 | $     6,723.11 | ₩         9,950,203.6880 | ₱           3,632.70 | 1.8507182
+03월 07일 | $    13,459.76 | ₩       19,920,448.0560 | ₱           7,409.65 | 1.8165180
+03월 11일 | $     1,334.45 | ₩         1,974,982.3000 | ₱             961.88 | 1.3873387
+03월 18일 | $     2,041.19 | ₩         3,020,955.5760 | ₱           1,832.47 | 1.1138980
+03월 26일 | $     1,690.69 | ₩         2,502,218.0920 | ₱           1,946.28 | 0.8686766
+03월 31일 | $        774.28 | ₩         1,145,932.7720 | ₱           1,064.58 | 0.7273088
+04월 06일 | $     3,660.57 | ₩         5,400,000.0000 | ₱           6,600.00 | 0.5500000
+  |   |   |   |  
+  |   |   |   |  
+  |   |   |   |  
+  |   |   |   |  
+  |   |   |   |  
+  |   |   |   |  
+  |   |   |   |  
+  |   |   |   |  
+
+
+
+</body>
+
+</html>
+
+
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/anaki/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/anaki/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+.font5
+	{color:windowtext;
+	font-size:8.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"맑은 고딕", monospace;
+	mso-font-charset:129;}
+tr
+	{mso-height-source:auto;
+	mso-ruby-visibility:none;}
+col
+	{mso-width-source:auto;
+	mso-ruby-visibility:none;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"맑은 고딕", monospace;
+	mso-font-charset:129;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:middle;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
 .xl63
 	{mso-number-format:"_-* \#\,\#\#0\.00_-\;\\-* \#\,\#\#0\.00_-\;_-* \0022-\0022_-\;_-\@_-";}
 .xl64
