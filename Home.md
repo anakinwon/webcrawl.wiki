@@ -67,146 +67,151 @@ td
 	{mso-number-format:"_-* \#\,\#\#0\.0000000_-\;\\-* \#\,\#\#0\.0000000_-\;_-* \0022-\0022_-\;_-\@_-";}
 .xl69
 	{font-weight:700;
-	mso-number-format:"_-* \#\,\#\#0_-\;\\-* \#\,\#\#0_-\;_-* \0022-\0022_-\;_-\@_-";
-	text-align:center;
-	border:.5pt solid windowtext;
-	background:#FFC000;
-	mso-pattern:black none;
-	white-space:normal;}
-.xl70
-	{font-weight:700;
 	mso-number-format:"_-* \#\,\#\#0\.0000_-\;\\-* \#\,\#\#0\.0000_-\;_-* \0022-\0022_-\;_-\@_-";
 	text-align:center;
 	border:.5pt solid windowtext;
 	background:#FFC000;
 	mso-pattern:black none;}
-.xl71
+.xl70
 	{font-weight:700;
 	mso-number-format:"_-* \#\,\#\#0\.000_-\;\\-* \#\,\#\#0\.000_-\;_-* \0022-\0022_-\;_-\@_-";
 	text-align:center;
 	border:.5pt solid windowtext;
 	background:#FFC000;
 	mso-pattern:black none;}
-.xl72
+.xl71
 	{font-weight:700;
 	mso-number-format:"_-* \#\,\#\#0\.0000000_-\;\\-* \#\,\#\#0\.0000000_-\;_-* \0022-\0022_-\;_-\@_-";
 	text-align:center;
 	border:.5pt solid windowtext;
 	background:#FFC000;
 	mso-pattern:black none;}
+.xl72
+	{font-weight:700;
+	mso-number-format:"_-\\$* \#\,\#\#0\.00_ \;_-\\$* \\-\#\,\#\#0\.00\\ \;_-\\$* \0022-\0022??_ \;_-\@_ ";
+	border:.5pt solid windowtext;
+	background:#FFC000;
+	mso-pattern:black none;}
 .xl73
+	{font-weight:700;
+	mso-number-format:"mm\0022월\0022\\ dd\0022일\0022";
+	text-align:center;
+	border:.5pt solid windowtext;}
+.xl74
+	{mso-number-format:"_-\\$* \#\,\#\#0\.00_ \;_-\\$* \\-\#\,\#\#0\.00\\ \;_-\\$* \0022-\0022??_ \;_-\@_ ";
+	border:.5pt solid windowtext;}
+.xl75
+	{mso-number-format:"_-\0022₩\0022* \#\,\#\#0\.0000_-\;\\-\0022₩\0022* \#\,\#\#0\.0000_-\;_-\0022₩\0022* \0022-\0022_-\;_-\@_-";
+	border:.5pt solid windowtext;}
+.xl76
+	{mso-number-format:"_-\[$₱-3409\]* \#\,\#\#0\.00_-\;\\-\[$₱-3409\]* \#\,\#\#0\.00_-\;_-\[$₱-3409\]* \0022-\0022??_-\;_-\@_-";
+	border:.5pt solid windowtext;}
+.xl77
+	{mso-number-format:"_-* \#\,\#\#0\.0000000_-\;\\-* \#\,\#\#0\.0000000_-\;_-* \0022-\0022_-\;_-\@_-";
+	border:.5pt solid windowtext;}
+.xl78
+	{font-weight:700;
+	mso-number-format:"mm\0022월\0022\\ dd\0022일\0022";
+	text-align:center;
+	border:.5pt solid windowtext;
+	background:#FBE2D5;
+	mso-pattern:black none;}
+.xl79
+	{color:#E97132;
+	font-weight:700;
+	mso-number-format:"mm\0022월\0022\\ dd\0022일\0022";
+	text-align:center;
+	border:.5pt solid windowtext;}
+.xl80
+	{mso-number-format:"_-\\$* \#\,\#\#0\.00000000_ \;_-\\$* \\-\#\,\#\#0\.00000000\\ \;_-\\$* \0022-\0022??_ \;_-\@_ ";
+	border:.5pt solid windowtext;}
+.xl81
+	{mso-number-format:"_-\\$* \#\,\#\#0\.00000000_ \;_-\\$* \\-\#\,\#\#0\.00000000\\ \;_-\\$* \0022-\0022??_ \;_-\@_ ";
+	border:.5pt solid windowtext;
+	background:#FBE2D5;
+	mso-pattern:black none;}
+.xl82
+	{color:#E97132;
+	mso-number-format:"_-\\$* \#\,\#\#0\.00000000_ \;_-\\$* \\-\#\,\#\#0\.00000000\\ \;_-\\$* \0022-\0022??_ \;_-\@_ ";
+	border:.5pt solid windowtext;}
+.xl83
+	{font-weight:700;
+	mso-number-format:"_-\0022₩\0022* \#\,\#\#0\.000_-\;\\-\0022₩\0022* \#\,\#\#0\.000_-\;_-\0022₩\0022* \0022-\0022_-\;_-\@_-";
+	border:.5pt solid windowtext;
+	background:#FFC000;
+	mso-pattern:black none;}
+.xl84
+	{mso-number-format:"_-\0022₩\0022* \#\,\#\#0\.000_-\;\\-\0022₩\0022* \#\,\#\#0\.000_-\;_-\0022₩\0022* \0022-\0022_-\;_-\@_-";
+	border:.5pt solid windowtext;}
+.xl85
+	{mso-number-format:"_-\0022₩\0022* \#\,\#\#0\.000_-\;\\-\0022₩\0022* \#\,\#\#0\.000_-\;_-\0022₩\0022* \0022-\0022_-\;_-\@_-";
+	border:.5pt solid windowtext;
+	background:#FBE2D5;
+	mso-pattern:black none;}
+.xl86
+	{color:#E97132;
+	mso-number-format:"_-\0022₩\0022* \#\,\#\#0\.000_-\;\\-\0022₩\0022* \#\,\#\#0\.000_-\;_-\0022₩\0022* \0022-\0022_-\;_-\@_-";
+	border:.5pt solid windowtext;}
+.xl87
+	{font-weight:700;
+	mso-number-format:"_-\[$₱-3409\]* \#\,\#\#0\.000_-\;\\-\[$₱-3409\]* \#\,\#\#0\.000_-\;_-\[$₱-3409\]* \0022-\0022??_-\;_-\@_-";
+	border:.5pt solid windowtext;
+	background:#FFC000;
+	mso-pattern:black none;}
+.xl88
+	{mso-number-format:"_-\[$₱-3409\]* \#\,\#\#0\.000_-\;\\-\[$₱-3409\]* \#\,\#\#0\.000_-\;_-\[$₱-3409\]* \0022-\0022??_-\;_-\@_-";
+	border:.5pt solid windowtext;}
+.xl89
+	{mso-number-format:"_-\[$₱-3409\]* \#\,\#\#0\.000_-\;\\-\[$₱-3409\]* \#\,\#\#0\.000_-\;_-\[$₱-3409\]* \0022-\0022??_-\;_-\@_-";
+	border:.5pt solid windowtext;
+	background:#FBE2D5;
+	mso-pattern:black none;}
+.xl90
+	{color:#E97132;
+	mso-number-format:"_-\[$₱-3409\]* \#\,\#\#0\.000_-\;\\-\[$₱-3409\]* \#\,\#\#0\.000_-\;_-\[$₱-3409\]* \0022-\0022??_-\;_-\@_-";
+	border:.5pt solid windowtext;}
+.xl91
+	{mso-number-format:"_-* \#\,\#\#0\.00000000_-\;\\-* \#\,\#\#0\.00000000_-\;_-* \0022-\0022_-\;_-\@_-";
+	border:.5pt solid windowtext;}
+.xl92
+	{mso-number-format:"_-* \#\,\#\#0\.00000000_-\;\\-* \#\,\#\#0\.00000000_-\;_-* \0022-\0022_-\;_-\@_-";
+	border:.5pt solid windowtext;
+	background:#FBE2D5;
+	mso-pattern:black none;}
+.xl93
+	{color:#E97132;
+	mso-number-format:"_-* \#\,\#\#0\.00000000_-\;\\-* \#\,\#\#0\.00000000_-\;_-* \0022-\0022_-\;_-\@_-";
+	border:.5pt solid windowtext;}
+.xl94
+	{font-weight:700;
+	mso-number-format:"_-* \#\,\#\#0\.00000000_-\;\\-* \#\,\#\#0\.00000000_-\;_-* \0022-\0022_-\;_-\@_-";
+	border:.5pt solid windowtext;
+	background:#FFC000;
+	mso-pattern:black none;}
+.xl95
+	{font-weight:700;
+	mso-number-format:"_-* \#\,\#\#0_-\;\\-* \#\,\#\#0_-\;_-* \0022-\0022_-\;_-\@_-";
+	text-align:center;
+	border:.5pt solid windowtext;
+	background:#FFC000;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl96
 	{font-weight:700;
 	mso-number-format:"_-* \#\,\#\#0_-\;\\-* \#\,\#\#0_-\;_-* \0022-\0022_-\;_-\@_-";
 	text-align:center;
 	border:.5pt solid windowtext;
 	background:#FFC000;
 	mso-pattern:black none;}
-.xl74
-	{font-weight:700;
-	mso-number-format:"_-\\$* \#\,\#\#0\.00_ \;_-\\$* \\-\#\,\#\#0\.00\\ \;_-\\$* \0022-\0022??_ \;_-\@_ ";
-	border:.5pt solid windowtext;
-	background:#FFC000;
-	mso-pattern:black none;}
-.xl75
-	{font-weight:700;
-	mso-number-format:"mm\0022월\0022\\ dd\0022일\0022";
-	text-align:center;
-	border:.5pt solid windowtext;}
-.xl76
-	{mso-number-format:"_-\\$* \#\,\#\#0\.00_ \;_-\\$* \\-\#\,\#\#0\.00\\ \;_-\\$* \0022-\0022??_ \;_-\@_ ";
-	border:.5pt solid windowtext;}
-.xl77
-	{mso-number-format:"_-\0022₩\0022* \#\,\#\#0\.0000_-\;\\-\0022₩\0022* \#\,\#\#0\.0000_-\;_-\0022₩\0022* \0022-\0022_-\;_-\@_-";
-	border:.5pt solid windowtext;}
-.xl78
-	{mso-number-format:"_-\[$₱-3409\]* \#\,\#\#0\.00_-\;\\-\[$₱-3409\]* \#\,\#\#0\.00_-\;_-\[$₱-3409\]* \0022-\0022??_-\;_-\@_-";
-	border:.5pt solid windowtext;}
-.xl79
-	{mso-number-format:"_-* \#\,\#\#0\.0000000_-\;\\-* \#\,\#\#0\.0000000_-\;_-* \0022-\0022_-\;_-\@_-";
-	border:.5pt solid windowtext;}
-.xl80
-	{font-weight:700;
-	mso-number-format:"mm\0022월\0022\\ dd\0022일\0022";
-	text-align:center;
-	border:.5pt solid windowtext;
-	background:#FBE2D5;
-	mso-pattern:black none;}
-.xl81
+.xl97
 	{color:red;
 	font-weight:700;
-	mso-number-format:"_-* \#\,\#\#0\.000_-\;\\-* \#\,\#\#0\.000_-\;_-* \0022-\0022_-\;_-\@_-";}
-.xl82
-	{color:#E97132;
-	font-weight:700;
-	mso-number-format:"mm\0022월\0022\\ dd\0022일\0022";
+	mso-number-format:"_-* \#\,\#\#0\.000_-\;\\-* \#\,\#\#0\.000_-\;_-* \0022-\0022_-\;_-\@_-";
 	text-align:center;
-	border:.5pt solid windowtext;}
-.xl83
-	{mso-number-format:"_-\\$* \#\,\#\#0\.00000000_ \;_-\\$* \\-\#\,\#\#0\.00000000\\ \;_-\\$* \0022-\0022??_ \;_-\@_ ";
-	border:.5pt solid windowtext;}
-.xl84
-	{mso-number-format:"_-\\$* \#\,\#\#0\.00000000_ \;_-\\$* \\-\#\,\#\#0\.00000000\\ \;_-\\$* \0022-\0022??_ \;_-\@_ ";
-	border:.5pt solid windowtext;
-	background:#FBE2D5;
-	mso-pattern:black none;}
-.xl85
-	{color:#E97132;
-	mso-number-format:"_-\\$* \#\,\#\#0\.00000000_ \;_-\\$* \\-\#\,\#\#0\.00000000\\ \;_-\\$* \0022-\0022??_ \;_-\@_ ";
-	border:.5pt solid windowtext;}
-.xl86
-	{font-weight:700;
-	mso-number-format:"_-\0022₩\0022* \#\,\#\#0\.000_-\;\\-\0022₩\0022* \#\,\#\#0\.000_-\;_-\0022₩\0022* \0022-\0022_-\;_-\@_-";
-	border:.5pt solid windowtext;
-	background:#FFC000;
-	mso-pattern:black none;}
-.xl87
-	{mso-number-format:"_-\0022₩\0022* \#\,\#\#0\.000_-\;\\-\0022₩\0022* \#\,\#\#0\.000_-\;_-\0022₩\0022* \0022-\0022_-\;_-\@_-";
-	border:.5pt solid windowtext;}
-.xl88
-	{mso-number-format:"_-\0022₩\0022* \#\,\#\#0\.000_-\;\\-\0022₩\0022* \#\,\#\#0\.000_-\;_-\0022₩\0022* \0022-\0022_-\;_-\@_-";
-	border:.5pt solid windowtext;
-	background:#FBE2D5;
-	mso-pattern:black none;}
-.xl89
-	{color:#E97132;
-	mso-number-format:"_-\0022₩\0022* \#\,\#\#0\.000_-\;\\-\0022₩\0022* \#\,\#\#0\.000_-\;_-\0022₩\0022* \0022-\0022_-\;_-\@_-";
-	border:.5pt solid windowtext;}
-.xl90
-	{font-weight:700;
-	mso-number-format:"_-\[$₱-3409\]* \#\,\#\#0\.000_-\;\\-\[$₱-3409\]* \#\,\#\#0\.000_-\;_-\[$₱-3409\]* \0022-\0022??_-\;_-\@_-";
-	border:.5pt solid windowtext;
-	background:#FFC000;
-	mso-pattern:black none;}
-.xl91
-	{mso-number-format:"_-\[$₱-3409\]* \#\,\#\#0\.000_-\;\\-\[$₱-3409\]* \#\,\#\#0\.000_-\;_-\[$₱-3409\]* \0022-\0022??_-\;_-\@_-";
-	border:.5pt solid windowtext;}
-.xl92
-	{mso-number-format:"_-\[$₱-3409\]* \#\,\#\#0\.000_-\;\\-\[$₱-3409\]* \#\,\#\#0\.000_-\;_-\[$₱-3409\]* \0022-\0022??_-\;_-\@_-";
-	border:.5pt solid windowtext;
-	background:#FBE2D5;
-	mso-pattern:black none;}
-.xl93
-	{color:#E97132;
-	mso-number-format:"_-\[$₱-3409\]* \#\,\#\#0\.000_-\;\\-\[$₱-3409\]* \#\,\#\#0\.000_-\;_-\[$₱-3409\]* \0022-\0022??_-\;_-\@_-";
-	border:.5pt solid windowtext;}
-.xl94
-	{mso-number-format:"_-* \#\,\#\#0\.00000000_-\;\\-* \#\,\#\#0\.00000000_-\;_-* \0022-\0022_-\;_-\@_-";
-	border:.5pt solid windowtext;}
-.xl95
-	{mso-number-format:"_-* \#\,\#\#0\.00000000_-\;\\-* \#\,\#\#0\.00000000_-\;_-* \0022-\0022_-\;_-\@_-";
-	border:.5pt solid windowtext;
-	background:#FBE2D5;
-	mso-pattern:black none;}
-.xl96
-	{color:#E97132;
-	mso-number-format:"_-* \#\,\#\#0\.00000000_-\;\\-* \#\,\#\#0\.00000000_-\;_-* \0022-\0022_-\;_-\@_-";
-	border:.5pt solid windowtext;}
-.xl97
-	{font-weight:700;
-	mso-number-format:"_-* \#\,\#\#0\.00000000_-\;\\-* \#\,\#\#0\.00000000_-\;_-* \0022-\0022_-\;_-\@_-";
-	border:.5pt solid windowtext;
-	background:#FFC000;
-	mso-pattern:black none;}
+	border-top:none;
+	border-right:none;
+	border-bottom:.5pt solid windowtext;
+	border-left:none;}
 ruby
 	{ruby-align:left;}
 rt
@@ -226,10 +231,10 @@ rt
 <body link="#467886" vlink="#96607D">
 
 
-  |   |   | 5,465.174 |  
--- | -- | -- | -- | --
-Transaction     Date | USDT | KRW | SUM | PI/USDT
-$               31,818.85 | ₩        47,074,248.036 | ₱       24,847.549 | 1.28056276
+5,465.174
+--
+Transaction | USDT | KRW | SUM | PI/USDT
+Date | $               31,818.85 | ₩        47,074,248.036 | ₱       24,847.549 | 1.28056276
 02월 21일 | $             60.00000000 | ₩              88,800.000 | ₱             93.793 | 0.63970000
 02월 24일 | $            271.27230000 | ₩             401,483.004 | ₱            178.270 | 1.52168654
 02월 25일 | $         1,132.94790000 | ₩          1,676,762.892 | ₱            731.820 | 1.54812343
