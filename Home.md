@@ -56,6 +56,451 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
+.xl63
+	{font-size:10.0pt;}
+.xl64
+	{font-size:14.0pt;
+	font-weight:700;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:.5pt solid windowtext;
+	border-right:.5pt hairline windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:none;
+	background:#D9D9D9;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl65
+	{font-size:10.0pt;
+	font-weight:700;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:.5pt solid windowtext;
+	border-right:.5pt hairline windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt hairline windowtext;
+	background:#D9D9D9;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl66
+	{font-size:10.0pt;
+	font-weight:700;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:"Short Date";
+	text-align:center;
+	border-top:.5pt solid windowtext;
+	border-right:.5pt hairline windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt hairline windowtext;
+	background:#D9D9D9;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl67
+	{font-size:10.0pt;
+	font-weight:700;
+	mso-number-format:"Short Date";
+	text-align:center;
+	border-top:.5pt solid windowtext;
+	border-right:.5pt hairline windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt hairline windowtext;
+	background:#D9D9D9;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl68
+	{font-size:10.0pt;
+	font-weight:700;
+	mso-number-format:"Short Date";
+	text-align:center;
+	border-top:.5pt solid windowtext;
+	border-right:none;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt hairline windowtext;
+	background:#D9D9D9;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl69
+	{color:#0088FE;
+	font-size:14.0pt;
+	font-weight:700;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:.5pt solid windowtext;
+	border-right:.5pt hairline windowtext;
+	border-bottom:.5pt hairline windowtext;
+	border-left:none;
+	background:#D9D9D9;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl70
+	{font-size:10.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:right;
+	border-top:.5pt solid windowtext;
+	border-right:.5pt hairline windowtext;
+	border-bottom:.5pt hairline windowtext;
+	border-left:.5pt hairline windowtext;
+	white-space:normal;}
+.xl71
+	{font-size:10.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:"_-* \#\,\#\#0_-\;\\-* \#\,\#\#0_-\;_-* \0022-\0022_-\;_-\@_-";
+	text-align:right;
+	border-top:.5pt solid windowtext;
+	border-right:.5pt hairline windowtext;
+	border-bottom:.5pt hairline windowtext;
+	border-left:.5pt hairline windowtext;
+	white-space:normal;}
+.xl72
+	{font-size:10.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:"_-* \#\,\#\#0_-\;\\-* \#\,\#\#0_-\;_-* \0022-\0022_-\;_-\@_-";
+	text-align:right;
+	border-top:.5pt solid windowtext;
+	border-right:none;
+	border-bottom:.5pt hairline windowtext;
+	border-left:.5pt hairline windowtext;
+	white-space:normal;}
+.xl73
+	{color:#00C49F;
+	font-size:14.0pt;
+	font-weight:700;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:.5pt hairline windowtext;
+	border-right:.5pt hairline windowtext;
+	border-bottom:.5pt hairline windowtext;
+	border-left:none;
+	background:#D9D9D9;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl74
+	{font-size:10.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:right;
+	border:.5pt hairline windowtext;
+	white-space:normal;}
+.xl75
+	{font-size:10.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:"_-* \#\,\#\#0_-\;\\-* \#\,\#\#0_-\;_-* \0022-\0022_-\;_-\@_-";
+	text-align:right;
+	border:.5pt hairline windowtext;
+	white-space:normal;}
+.xl76
+	{color:red;
+	font-size:10.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:"_-* \#\,\#\#0_-\;\\-* \#\,\#\#0_-\;_-* \0022-\0022_-\;_-\@_-";
+	text-align:right;
+	border:.5pt hairline windowtext;
+	white-space:normal;}
+.xl77
+	{color:red;
+	font-size:10.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:"_-* \#\,\#\#0_-\;\\-* \#\,\#\#0_-\;_-* \0022-\0022_-\;_-\@_-";
+	text-align:right;
+	border-top:.5pt hairline windowtext;
+	border-right:none;
+	border-bottom:.5pt hairline windowtext;
+	border-left:.5pt hairline windowtext;
+	white-space:normal;}
+.xl78
+	{color:#FFBB28;
+	font-size:14.0pt;
+	font-weight:700;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:.5pt hairline windowtext;
+	border-right:.5pt hairline windowtext;
+	border-bottom:.5pt hairline windowtext;
+	border-left:none;
+	background:#D9D9D9;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl79
+	{font-size:10.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:"_-* \#\,\#\#0_-\;\\-* \#\,\#\#0_-\;_-* \0022-\0022_-\;_-\@_-";
+	text-align:right;
+	border-top:.5pt hairline windowtext;
+	border-right:none;
+	border-bottom:.5pt hairline windowtext;
+	border-left:.5pt hairline windowtext;
+	white-space:normal;}
+.xl80
+	{color:#FF8042;
+	font-size:14.0pt;
+	font-weight:700;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:.5pt hairline windowtext;
+	border-right:.5pt hairline windowtext;
+	border-bottom:.5pt hairline windowtext;
+	border-left:none;
+	background:#D9D9D9;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl81
+	{color:#8884D8;
+	font-size:14.0pt;
+	font-weight:700;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:.5pt hairline windowtext;
+	border-right:.5pt hairline windowtext;
+	border-bottom:.5pt hairline windowtext;
+	border-left:none;
+	background:#D9D9D9;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl82
+	{color:#FF6B6B;
+	font-size:14.0pt;
+	font-weight:700;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:.5pt hairline windowtext;
+	border-right:.5pt hairline windowtext;
+	border-bottom:.5pt hairline windowtext;
+	border-left:none;
+	background:#D9D9D9;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl83
+	{color:#6BCB77;
+	font-size:14.0pt;
+	font-weight:700;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:.5pt hairline windowtext;
+	border-right:.5pt hairline windowtext;
+	border-bottom:.5pt hairline windowtext;
+	border-left:none;
+	background:#D9D9D9;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl84
+	{color:#4D96FF;
+	font-size:14.0pt;
+	font-weight:700;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:.5pt hairline windowtext;
+	border-right:.5pt hairline windowtext;
+	border-bottom:1.0pt solid black;
+	border-left:none;
+	background:#D9D9D9;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl85
+	{font-size:10.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:right;
+	border-top:.5pt hairline windowtext;
+	border-right:.5pt hairline windowtext;
+	border-bottom:1.0pt solid black;
+	border-left:.5pt hairline windowtext;
+	white-space:normal;}
+.xl86
+	{font-size:10.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:"_-* \#\,\#\#0_-\;\\-* \#\,\#\#0_-\;_-* \0022-\0022_-\;_-\@_-";
+	text-align:right;
+	border-top:.5pt hairline windowtext;
+	border-right:.5pt hairline windowtext;
+	border-bottom:1.0pt solid black;
+	border-left:.5pt hairline windowtext;
+	white-space:normal;}
+.xl87
+	{font-size:10.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:"_-* \#\,\#\#0_-\;\\-* \#\,\#\#0_-\;_-* \0022-\0022_-\;_-\@_-";
+	text-align:right;
+	border-top:.5pt hairline windowtext;
+	border-right:none;
+	border-bottom:1.0pt solid black;
+	border-left:.5pt hairline windowtext;
+	white-space:normal;}
+.xl88
+	{font-size:10.0pt;
+	font-weight:700;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:"\#\,\#\#0";
+	text-align:right;
+	border-top:none;
+	border-right:.5pt hairline windowtext;
+	border-bottom:1.0pt solid black;
+	border-left:.5pt hairline windowtext;
+	background:#A6A6A6;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl89
+	{font-size:10.0pt;
+	font-weight:700;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:"\#\,\#\#0";
+	text-align:right;
+	border-top:none;
+	border-right:none;
+	border-bottom:1.0pt solid black;
+	border-left:.5pt hairline windowtext;
+	background:#A6A6A6;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl90
+	{font-size:12.0pt;
+	font-weight:700;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	border-top:1.0pt solid black;
+	border-right:.5pt hairline windowtext;
+	border-bottom:1.0pt solid black;
+	border-left:none;
+	background:#A6A6A6;
+	mso-pattern:black none;
+	white-space:normal;}
+.xl91
+	{font-size:12.0pt;
+	font-weight:700;
+	text-align:center;
+	border-top:1.0pt solid black;
+	border-right:.5pt hairline windowtext;
+	border-bottom:1.0pt solid black;
+	border-left:none;
+	background:#A6A6A6;
+	mso-pattern:black none;
+	white-space:normal;}
+ruby
+	{ruby-align:left;}
+rt
+	{color:windowtext;
+	font-size:8.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"맑은 고딕", monospace;
+	mso-font-charset:129;
+	mso-char-type:none;
+	display:none;}
+-->
+</style>
+</head>
+
+<body link="#467886" vlink="#96607D">
+
+
+카테고리 | 잔액범위 | 2025-03-27 | 2025-03-31 | 2025-04-03 | 2025-04-04 | 2025-04-07 | 2025-04-08 | 2025-04-09 | 2025-04-10 | 2025-04-11
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+고래 | +10,000,000π | 16 | 15 | 15 | 18 | 22 | 22 | 22 | 22 | 22
+상어 | 1,000,000-10,000,000π | 10,007 | 10,008 | 10,008 | 10,005 | 10,006 | 10,006 | 10,006 | 10,007 | 10,007
+돌고래 | 100,000-1,000,000π | 286 | 286 | 283 | 280 | 284 | 282 | 282 | 281 | 282
+참치 | 10,000-100,000π | 5,619 | 5,633 | 5,649 | 5,681 | 5,652 | 5,640 | 5,646 | 5,658 | 5,669
+물고기 | 1,000-10,000π | 156,700 | 156,964 | 157,435 | 157,680 | 158,087 | 158,156 | 158,274 | 158,296 | 158,382
+새우 | 100-1,000π | 897,160 | 897,021 | 897,410 | 897,766 | 899,384 | 899,508 | 899,542 | 899,291 | 898,833
+플랑크톤 | 10-100π | 1,096,264 | 1,097,157 | 1,097,086 | 1,097,398 | 1,098,621 | 1,099,135 | 1,099,180 | 1,098,992 | 1,098,512
+미생물 | 0-10π | 10,341,854 | 10,340,881 | 10,366,341 | 10,367,325 | 10,622,387 | 10,678,996 | 10,719,347 | 10,750,648 | 10,823,975
+전체 | 합계 | 12,507,906 | 12,507,965 | 12,534,227 | 12,536,144 | 12,794,443 | 12,851,745 | 12,892,299 | 12,923,192 | 12,995,682
+
+
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/anaki/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/anaki/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+.font5
+	{color:windowtext;
+	font-size:8.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"맑은 고딕", monospace;
+	mso-font-charset:129;}
+tr
+	{mso-height-source:auto;
+	mso-ruby-visibility:none;}
+col
+	{mso-width-source:auto;
+	mso-ruby-visibility:none;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"맑은 고딕", monospace;
+	mso-font-charset:129;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:middle;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
 .xl65
 	{mso-number-format:"_-* \#\,\#\#0\.0000_-\;\\-* \#\,\#\#0\.0000_-\;_-* \0022-\0022_-\;_-\@_-";}
 .xl66
