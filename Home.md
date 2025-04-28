@@ -56,6 +56,148 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
+.xl65
+	{text-align:center;}
+.xl66
+	{text-align:center;
+	border:.5pt solid windowtext;}
+.xl67
+	{border:.5pt solid windowtext;}
+.xl68
+	{color:white;
+	font-weight:700;
+	text-align:center;
+	border:.5pt solid windowtext;
+	background:#E97132;
+	mso-pattern:black none;}
+.xl69
+	{color:#006100;
+	border:.5pt solid windowtext;
+	background:#C6EFCE;
+	mso-pattern:black none;}
+.xl70
+	{font-weight:700;
+	border:.5pt solid windowtext;}
+.xl71
+	{font-weight:700;
+	border:.5pt solid windowtext;
+	background:#94DCF8;
+	mso-pattern:black none;}
+.xl72
+	{font-weight:700;
+	text-align:center;
+	border:.5pt solid windowtext;
+	background:#94DCF8;
+	mso-pattern:black none;}
+.xl73
+	{color:#006100;
+	border:.5pt solid windowtext;
+	background:#C6EFCE;
+	mso-pattern:black none;
+	white-space:normal;}
+ruby
+	{ruby-align:left;}
+rt
+	{color:windowtext;
+	font-size:8.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"맑은 고딕", monospace;
+	mso-font-charset:129;
+	mso-char-type:none;
+	display:none;}
+-->
+</style>
+</head>
+
+<body link="#467886" vlink="#96607D">
+
+
+국가공인 SQLP 자격검정 핵심노트 I & II |   |   |   |   |  
+-- | -- | -- | -- | -- | --
+구분 | 과목 |   | 개관식 | 단답형 | 서술형 | 합계
+1권 | 1장 | SQL 수행 구조 | 데이터베이스   아키텍쳐     SQL 처리 과정     데이터베이스 I/O 메커니즘 | 25 | 3 | 0 | 28
+2장 | SQL 분석 도구 | 예상   실행계획     SQL 트레이스     응답 시간 분석 | 13 | 11 | 0 | 24
+3장 | 인덱스 튜닝 | 인덱스   기본 원리     테이블 엑세스 최소화     인덱스 스캔 효율화     인덱스 설계 | 54 | 4 | 8 | 66
+4장 | 조인 튜닝 | NL   조인     소트 머지 조인     해시 조인     스칼라 서브쿼리     고급 조인 기법 | 31 | 5 | 24 | 60
+5장 | SQL 옵티마이저 | SQL  옵티마이징 원리     SQL 공유 및 재사용     쿼리 변환 | 31 | 7 | 7 | 45
+2권 | 6장 | 고급  SQL튜닝 I | 소트   튜닝     DML 튜닝     데이터베이스 CALL 최소화 | 80 | 5 | 33 | 118
+6장 | 고급  SQL튜닝 II | 파티셔닝     대용량 배치 프로그램 튜닝     고급 SQL 활용 |   |   |   | 0
+7장 | Lock과 트랜잭션 동시성 제어 | Lock     트랜잭션     동시성 제어 | 35 | 3 | 0 | 38
+8장 | 실전모의고사 I | 과목 III SQL 고급 활용 및 튜닝 | 34 | 6 | 2 | 42
+8장 | 실전모의고사 II |   | 34 | 6 | 2 | 42
+합계 |   | 337 | 50 | 76 | 463
+
+
+
+</body>
+
+</html>
+
+
+
+
+
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/anaki/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/anaki/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+.font5
+	{color:windowtext;
+	font-size:8.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"맑은 고딕", monospace;
+	mso-font-charset:129;}
+tr
+	{mso-height-source:auto;
+	mso-ruby-visibility:none;}
+col
+	{mso-width-source:auto;
+	mso-ruby-visibility:none;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"맑은 고딕", monospace;
+	mso-font-charset:129;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:middle;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
 .xl63
 	{font-size:10.0pt;}
 .xl64
