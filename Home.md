@@ -1,49 +1,70 @@
+계층쿼리 - 조직도
 
-닷파이(.pi) 도메인에 대한 고찰!
+CREATE TABLE HTABLE (
+	  DEPT_NO      int NOT  NULL
+	, DEPT_NM      nvarchar (500) NOT NULL
+	, UP_DEPT_NO   int NOT  NULL
+	, JOIN_DT      DATETIME
+)
 
-1. Dr.니콜라스가 야심차게 준비한 오픈메인넷 후 최고의 이벤트- "닷파이(.pi) 도메인 경매"
-   - Dr.콜라스는 수 많은 파이오니어 및 기업에서 참가하기를 원하겠지요!
-   - 코어팀 입장에서는 최초의 자체 비지니스 성공 사례가 될 것이고,
-   - 파이오니어 입장에서는 비지니스 및 web3를 이끌어가는 리더가 되는 초석이 될거라 생각할 겁니다.
-   - "닷파이(.pi) 도메인 경매"의 성공의 의미는? 파이네트워크의 시작과 동시에 자축하는 이정표가 될거라 생각해 봅니다.
+INSERT INTO HTABLE (DEPT_NO	, DEPT_NM	, UP_DEPT_NO	, JOIN_DT)  VALUES (1, '총무부', 0, getdate());
+INSERT INTO HTABLE (DEPT_NO	, DEPT_NM	, UP_DEPT_NO	, JOIN_DT)  VALUES (2, '인사부', 0, getdate());
+INSERT INTO HTABLE (DEPT_NO	, DEPT_NM	, UP_DEPT_NO	, JOIN_DT)  VALUES (3, '자재부', 0, getdate());
 
+INSERT INTO HTABLE (DEPT_NO	, DEPT_NM	, UP_DEPT_NO	, JOIN_DT)  VALUES (4, '총무1팀', 1, getdate());
+INSERT INTO HTABLE (DEPT_NO	, DEPT_NM	, UP_DEPT_NO	, JOIN_DT)  VALUES (5, '총무2팀', 1, getdate());
+INSERT INTO HTABLE (DEPT_NO	, DEPT_NM	, UP_DEPT_NO	, JOIN_DT)  VALUES (6, '총무3팀', 1, getdate());
 
-2. 코어팀의 코인가격을 누르고 있다는 가설
-   - 특별한 사유(닷파이(.pi) 도메인 경매)로 코어팀은 "파이의 가격 조정"하고 싶어 합니다.
-   - 바이낸스,  코인베이스, 초대형 고래들이 거래에 참여하면 코어팀의 가격 통제가 불가하여,
-   - 코어팀의 목적달성을 위해서 초대형 거래소를 오픈하지 않고 있을 수 있다는 가장을 해 봅니다.
+INSERT INTO HTABLE (DEPT_NO	, DEPT_NM	, UP_DEPT_NO	, JOIN_DT)  VALUES (7, '인사1팀', 2, getdate());
+INSERT INTO HTABLE (DEPT_NO	, DEPT_NM	, UP_DEPT_NO	, JOIN_DT)  VALUES (8, '인사2팀', 2, getdate());
+INSERT INTO HTABLE (DEPT_NO	, DEPT_NM	, UP_DEPT_NO	, JOIN_DT)  VALUES (9, '인사3팀', 2, getdate());
 
-
-3. 예컨대, 일반인이 일반도메인(testpicoin)을 구매하고 싶다는 시나리오를 그려 봅니다.
-  아래의 링크에서 일반 도메인을 (17,000원~65,000원)에 구매할 수 있습니다.
-   <구매처- https://domain.gabia.com/regist/regist_step1.php>
-   *. 구매 금액 예시
-   - www.testpicoin.com     17,000원 
-   - www.testpicoin.co.kr   15,000원
-   - www.testpicoin.net     24,000원
-   - www.testpicoin.or.kr   30,000원(비영리 기관)
-   - www.testpicoin.io      65,000원(영국령 인도양 지역)
-
-
-4. 닷파이(.pi) 도메인 경매 최소 입찰가
-   - 11,000원 내외 = 10파이 x 1,030 원($0.73) (2025-05-20일,10:00 기준)
-   - 현재 파이코인 시세로 계산 시 파이 가격은 매우 적정해 보입니다.
-
-   - 만약, 파이 가격이 10불이라면, 도메인경매 시작가는 140,000원 내외입니다.
-   - 최초입찰가가 너무 크다 가정했을 때, 저라면 입찰에 응하지 않을 것 같습니다.
-   - 정말 필요한 1~2개 정도 입찰을 할 수는 있겠지만, 그래도 부담스럽습니다.
+INSERT INTO HTABLE (DEPT_NO	, DEPT_NM	, UP_DEPT_NO	, JOIN_DT)  VALUES (10, '인사1팀', 3, getdate());
+INSERT INTO HTABLE (DEPT_NO	, DEPT_NM	, UP_DEPT_NO	, JOIN_DT)  VALUES (11, '인사2팀', 3, getdate());
+INSERT INTO HTABLE (DEPT_NO	, DEPT_NM	, UP_DEPT_NO	, JOIN_DT)  VALUES (12, '인사3팀', 3, getdate());
 
 
-4. 사실, 지금의 파이의 가격은 우리보다도, Dr.니서방이나 코어팀이 더 실망이 크지 않을까요?
-   - 지금 파이의 가격이 너무 저렴하다면, 그럴만한 이유가 충분히 있다고 생각합니다.
-   - 25년 IT전문가 입장에서 보는 "파이도메인경매"는 대단한 신의 한수라고 생각하는 1인입니다.
+INSERT INTO HTABLE (DEPT_NO	, DEPT_NM	, UP_DEPT_NO	, JOIN_DT)  VALUES (13, '총무1과', 4, getdate());
+INSERT INTO HTABLE (DEPT_NO	, DEPT_NM	, UP_DEPT_NO	, JOIN_DT)  VALUES (14, '총무2과', 4, getdate());
+INSERT INTO HTABLE (DEPT_NO	, DEPT_NM	, UP_DEPT_NO	, JOIN_DT)  VALUES (15, '총무3과', 4, getdate());
 
 
 
-Epilogue, 
-만약에 말입니다. 저의 어설픈 가설이 맞다면, 
-6월 28일 이후에는, 대형거래소들의 상장 및 초대형 고래들 유입과 움직임이 활발해 지고, 
-제어할 수 없는 파이의 포텐이 터질거라 심하게 의심해 봅니다.^^
+SELECT B.DEPT_NM  AS UP_DEPT_NM
+     , B.DEPT_NO  AS UP_DEPT_NO
+     , A.DEPT_NM
+     , A.DEPT_NO
+  FROM HTABLE A JOIN HTABLE B ON A.UP_DEPT_NO = B.DEPT_NO
+ ORDER BY B.UP_DEPT_NO;
+
+
+SELECT * FROM HTABLE;
+
+WITH DEPT_CTE AS 
+    ( SELECT DEPT_NO
+           , DEPT_NM
+           , UP_DEPT_NO 
+           , 0 AS LEVEL 
+           , CONVERT(VARCHAR(500), FORMAT(DEPT_NO,'00000')) AS CD_PATH 
+        FROM HTABLE WITH(NOLOCK) 
+       UNION ALL 
+      SELECT DT.DEPT_NO
+           , DT.DEPT_NM
+           , DT.UP_DEPT_NO 
+           , DC.LEVEL + 1 
+           , CONVERT(VARCHAR(500), DC.CD_PATH + '>' +　CONVERT(VARCHAR, FORMAT(DT.DEPT_NO,'00000'))) AS CD_PATH 
+        FROM HTABLE DT WITH(NOLOCK) INNER JOIN DEPT_CTE DC ON DC.DEPT_NO = DT.UP_DEPT_NO
+    ) 
+SELECT replicate('    ', LEVEL) + DEPT_NM AS 상품명 
+     , DEPT_NO        as 카테고리번호
+     , DEPT_NM        as 카테고리명
+     , UP_DEPT_NO     as 상위카테고리번호
+     , LEVEL          as 레벨
+  FROM DEPT_CTE WITH(NOLOCK) 
+ ORDER BY CD_PATH
+
+
+
 
 
 
