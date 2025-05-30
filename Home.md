@@ -2,7 +2,6 @@ https://blockexplorer.minepi.com/mainnet/accounts/GASWBDATCXXIUGHR7DWSFAAONZB2L5
 
 GASWBDATCXXIUGHR7DWSFAAONZB2L5NFMBTDCYQQ2TQLRQNCTKJ2AODM
 
-```
 |#|채널명......|신뢰도|업로드빈도..|시청빈도.|시청이유..........|
 |--|--|--|--|--|--|
 |1|아이언페이스|..100%|한달에 1번..|무조건 봄|정확한Fact기반....|
@@ -14,7 +13,6 @@ GASWBDATCXXIUGHR7DWSFAAONZB2L5NFMBTDCYQQ2TQLRQNCTKJ2AODM
 |7|주플릭스....|..100%|한달에 1번..|가끔 봄..|정확한Fact기반....|
 |8|파이TV......|...50%|일주일에 1회|잘  안봄.|목소리가 싫어서...|
 |9|Lee ACE.....|...30%|거의 매일...|거의 안봄|유치한 견해.......|
-```
 
 
 계층쿼리 - 조직도
